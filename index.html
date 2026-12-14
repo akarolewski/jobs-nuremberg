@@ -25,10 +25,10 @@ p{margin:0 0 1em;max-width:68ch}
 a{color:inherit;text-decoration-color:var(--coral);text-decoration-thickness:2px;text-underline-offset:3px}
 a:focus-visible,button:focus-visible{outline:3px solid var(--coral);outline-offset:2px}
 .hero{background:var(--indigo);color:#fff}
-.hero .in{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,1fr);gap:clamp(24px,4vw,56px);align-items:center}
+.hero .in{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);gap:clamp(24px,4vw,56px);align-items:center}
 .hero p{color:#dfe3f5;font-size:18px}
 .hero .lead{font-size:20px;color:#fff}
-.tag{width:100%;max-width:440px;justify-self:center;display:block}
+.tag{width:100%;height:auto;display:block;border-radius:14px;box-shadow:0 18px 40px rgba(0,0,0,.35)}
 nav{position:sticky;top:0;z-index:5;background:var(--bg);border-bottom:1px solid var(--line)}
 nav .wrap{display:flex;align-items:center;gap:8px;max-width:1180px;margin:0 auto;padding:8px max(5vw,16px)}
 nav .scroll{display:flex;gap:4px;flex:1}
@@ -37,7 +37,8 @@ nav a:hover{background:var(--ind2)}
 #lang{flex:none;min-height:44px;padding:0 16px;border-radius:99px;border:2px solid var(--coral);background:var(--coral);color:#fff;font:700 15px Archivo,system-ui,sans-serif;cursor:pointer}
 .scroll{overflow-x:auto}
 .rank{display:grid;margin-top:28px}
-.row{display:grid;grid-template-columns:56px minmax(0,1.2fr) minmax(0,1fr);gap:8px 22px;padding:20px 0;border-top:1px solid var(--line);align-items:start}
+.row img{width:100%;height:auto;aspect-ratio:3/2;object-fit:cover;border-radius:10px;display:block}
+.row{display:grid;grid-template-columns:56px 190px minmax(0,1.3fr) minmax(0,1fr);gap:8px 22px;padding:20px 0;border-top:1px solid var(--line);align-items:start}
 .num{font-size:40px;font-weight:800;line-height:1;color:var(--coral)}
 .row.low .num{color:var(--muted)}
 .row p{margin:.3em 0 0;color:var(--muted);font-size:15.5px}
@@ -68,6 +69,7 @@ ul.check input{width:22px;height:22px;flex:none;margin:2px 0 0;accent-color:var(
 ul.check input:checked+span{color:var(--muted);text-decoration:line-through}
 .listings{columns:2 300px;gap:32px;padding-left:1.1em;margin:12px 0 0}
 .listings li{margin-bottom:8px;break-inside:avoid}
+.listings li.hot{list-style:none;margin-left:-1.1em;background:var(--ind2);border-left:4px solid var(--coral);padding:12px 14px;border-radius:8px;font-weight:600}
 footer{background:var(--indigo);color:#dfe3f5;font-size:14px}
 footer a{color:#fff}
 footer p{max-width:none}
@@ -81,7 +83,7 @@ footer p{max-width:none}
 .letter h3{margin:0}
 .letter pre{white-space:pre-wrap;font:15px/1.6 Archivo,system-ui,sans-serif;margin:0;overflow-wrap:anywhere}
 .letter .cp{min-height:44px;background:var(--coral);border-color:var(--coral);color:#fff}
-@media(max-width:760px){.hero .in{grid-template-columns:minmax(0,1fr)}.tag{max-width:300px}.row{grid-template-columns:44px minmax(0,1fr)}.row .pay{grid-column:2}.num{font-size:32px}.money .in{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:760px){.hero .in{grid-template-columns:minmax(0,1fr)}.row{grid-template-columns:44px minmax(0,1fr)}.row>*:not(.num){grid-column:2}.row img{aspect-ratio:2/1}.num{font-size:32px}.money .in{grid-template-columns:minmax(0,1fr)}}
 @media(max-width:600px){table{font-size:13px}.stack thead{display:none}.stack tr{display:grid;padding-block:10px;border-bottom:1px solid var(--line)}.stack td{display:flow-root;border:0;padding:3px 0;padding-inline-start:8em;text-align:start}.stack td::before{content:attr(data-en);float:inline-start;width:7.5em;margin-inline-start:-8em;white-space:normal;color:var(--muted);font-weight:600}.stack td:empty{display:none}:root[data-l=de] .stack td::before{content:attr(data-de)}}
 </style>
 </head>
@@ -94,35 +96,7 @@ footer p{max-width:none}
       <p class="lead"><span data-t="en">The best-paid and least physically demanding option: expert roles in apparel sourcing, buying and quality assurance, either employed with some home office or freelance as a consultant.</span><span data-t="de">Am besten bezahlt und körperlich leicht: Expertenjobs in Sourcing, Einkauf und Qualitätssicherung von Bekleidung, fest angestellt mit Homeoffice-Anteil oder freiberuflich als Berater.</span></p>
       <p><span data-t="en">The market rate is roughly €4,400–5,800 gross per month, well above retail or care work. Below: the directions ranked, regional employers, the best job portals and funding from the employment agency.</span><span data-t="de">Marktüblich sind dort rund 4.400–5.800 € brutto im Monat, deutlich mehr als im Verkauf oder in der Pflege. Unten stehen die Richtungen nach Rang, Arbeitgeber in der Region, die besten Jobportale und Fördergeld der Arbeitsagentur.</span></p>
     </div>
-    <svg class="tag" viewBox="0 0 400 470" role="img" aria-label="Hang tag: apparel, sourcing, QA, suppliers, product development, Turkey, China">
-      <path d="M200 8 C 150 40, 250 60, 200 96" fill="none" stroke="#e8543a" stroke-width="4" stroke-linecap="round"/>
-      <path d="M86 112 L200 70 L314 112 L314 440 Q314 456 298 456 L102 456 Q86 456 86 440 Z" fill="#14204f" transform="translate(10 10)" opacity=".55"/>
-      <path d="M86 112 L200 70 L314 112 L314 440 Q314 456 298 456 L102 456 Q86 456 86 440 Z" fill="#ffffff"/>
-      <path d="M86 112 L200 70 L314 112 L314 150 L86 150 Z" fill="#e8543a"/>
-      <circle cx="200" cy="100" r="13" fill="#23306b"/>
-      <circle cx="200" cy="100" r="7" fill="#fff"/>
-      <g font-family="Archivo,sans-serif">
-        <text x="200" y="140" text-anchor="middle" font-weight="800" font-size="16" fill="#fff" data-t="en">PROFILE</text>
-        <text x="200" y="140" text-anchor="middle" font-weight="800" font-size="16" fill="#fff" data-t="de">PROFIL</text>
-        <text x="112" y="196" font-size="15" fill="#4b5270" data-t="en">Industry</text>
-        <text x="112" y="196" font-size="15" fill="#4b5270" data-t="de">Branche</text>
-        <text x="112" y="222" font-size="24" font-weight="800" fill="#141a33" data-t="en">Apparel</text>
-        <text x="112" y="222" font-size="24" font-weight="800" fill="#141a33" data-t="de">Bekleidung</text>
-        <line x1="112" y1="240" x2="288" y2="240" stroke="#d9dceb" stroke-width="2"/>
-        <text x="112" y="270" font-size="15" fill="#4b5270" data-t="en">Strengths</text>
-        <text x="112" y="270" font-size="15" fill="#4b5270" data-t="de">Stärken</text>
-        <text x="112" y="296" font-size="19" font-weight="600" fill="#141a33">Sourcing · QA</text>
-        <text x="112" y="322" font-size="19" font-weight="600" fill="#141a33" data-t="en">Suppliers</text>
-        <text x="112" y="322" font-size="19" font-weight="600" fill="#141a33" data-t="de">Lieferanten</text>
-        <text x="112" y="348" font-size="19" font-weight="600" fill="#141a33" data-t="en">Product development</text>
-        <text x="112" y="348" font-size="19" font-weight="600" fill="#141a33" data-t="de">Produktentwicklung</text>
-        <line x1="112" y1="366" x2="288" y2="366" stroke="#d9dceb" stroke-width="2"/>
-        <text x="112" y="396" font-size="15" fill="#4b5270" data-t="en">Markets</text>
-        <text x="112" y="396" font-size="15" fill="#4b5270" data-t="de">Märkte</text>
-        <text x="112" y="424" font-size="24" font-weight="800" fill="#e8543a" data-t="en">Turkey · China</text>
-        <text x="112" y="424" font-size="24" font-weight="800" fill="#e8543a" data-t="de">Türkei · China</text>
-      </g>
-    </svg>
+    <img class="tag" src="img/hero.webp" width="1200" height="800" alt="Desk with fabric samples, swatch books, a laptop and a world map with a route to Istanbul and Shanghai">
   </div>
 </header>
 
@@ -215,32 +189,32 @@ const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;'
 const b=(o)=>`<span data-t="en">${esc(o[0])}</span><span data-t="de">${esc(o[1])}</span>`;
 const MAX=6500;
 const R=[
- {t:['Apparel sourcing, buying and product development (employed)','Sourcing, Einkauf und Produktentwicklung Bekleidung (fest angestellt)'],
+ {img:'sourcing',t:['Apparel sourcing, buying and product development (employed)','Sourcing, Einkauf und Produktentwicklung Bekleidung (fest angestellt)'],
   d:['Sourcing Manager, Global Sourcer, textile buyer, apparel product manager. Exactly his own experience; the CV should highlight results and supplier relationships.','Sourcing Manager, Global Sourcer, Einkäufer Textil, Produktmanager Bekleidung. Genau die eigene Erfahrung; im Lebenslauf zählen Ergebnisse und Lieferantenkontakte.'],
   lo:4410,hi:5789,pay:['€4,410–5,789','4.410–5.789 €'],src:['median €5,053, gehalt.de','Median 5.053 €, gehalt.de'],
   tags:[['often 1–3 days home office','oft 1–3 Tage Homeoffice'],['physically light','körperlich leicht'],['some travel','gelegentlich Reisen']],top:1},
- {t:['Freelance or interim: sourcing, QA, product development','Freiberuflich oder Interim: Sourcing, QS, Produktentwicklung'],
+ {img:'remote',t:['Freelance or interim: sourcing, QA, product development','Freiberuflich oder Interim: Sourcing, QS, Produktentwicklung'],
   d:['Sourcing agent for smaller brands, Turkey and China consultant, interim projects. Laptop work at your own pace; assignments are irregular, and a profile on LinkedIn, Malt or freelancermap is a must.','Sourcing-Agent für kleinere Marken, Berater für Türkei und China, Interim-Projekte. Arbeit vom Laptop und eigenes Tempo; Aufträge kommen unregelmäßig, ein Profil auf LinkedIn, Malt oder freelancermap ist Pflicht.'],
   lo:4000,hi:6500,pay:['€300–1,300 per day','300–1.300 € pro Tag'],src:['Malt profiles €300–550; interim average about €1,300','Malt-Profile 300–550 €; Interim im Schnitt ca. 1.300 €'],
   tags:[['mostly remote','überwiegend remote'],['physically light','körperlich leicht']],top:1},
- {t:['Quality assurance and supplier audits (supply chain law)','Qualitätssicherung und Lieferanten-Audits (Lieferkettengesetz)'],
+ {img:'quality',t:['Quality assurance and supplier audits (supply chain law)','Qualitätssicherung und Lieferanten-Audits (Lieferkettengesetz)'],
   d:['Textile QA, supplier quality manager, social compliance auditor. Demand is growing; a certificate (APSCA or SMETA) is usually expected, and the employment agency can fund it.','QS Textil, Supplier Quality Manager, Social-Compliance-Auditor. Die Nachfrage wächst; meist wird ein Zertifikat (APSCA oder SMETA) erwartet, das die Arbeitsagentur fördern kann.'],
   lo:4400,hi:5800,pay:['similar to no. 1','ähnlich wie Platz 1'],src:['estimate; freelance auditors also wanted','Schätzung; auch freie Auditoren gesucht'],
   tags:[['partly remote','teilweise remote'],['travel','Reisetätigkeit']]},
- {t:['Fashion adviser in premium or sports retail','Modeberater im Premium- oder Sporthandel'],
+ {img:'retail',t:['Fashion adviser in premium or sports retail','Modeberater im Premium- oder Sporthandel'],
   d:['Wöhrl, Schiesser, Tommy Hilfiger, the adidas and Puma outlets in Herzogenaurach. Quick to start and product knowledge counts; clearly lower pay.','Wöhrl, Schiesser, Tommy Hilfiger, Outlets von adidas und Puma in Herzogenaurach. Schneller Einstieg, Warenkenntnis zählt; deutlich weniger Gehalt.'],
   lo:2600,hi:3200,pay:['about €2,600–3,200','ca. 2.600–3.200 €'],src:['estimate based on retail pay scale','Schätzung nach Handelstarif'],
   tags:[['on site','vor Ort'],['lots of standing, Saturdays','viel Stehen, Samstage']],low:1},
- {t:['Public transport with paid training','Nahverkehr mit bezahlter Ausbildung'],
+ {img:'transport',t:['Public transport with paid training','Nahverkehr mit bezahlter Ausbildung'],
   d:['Bus driver at VAG, customer service on regional trains at Deutsche Bahn. Secure and paid by collective agreement; shift work and weekends.','Busfahrer bei der VAG, Kundenbetreuer im Nahverkehr bei der DB. Sicher und tarifgebunden; Schichtdienst und Wochenenden.'],
   lo:3000,hi:3300,pay:['about €3,200','ca. 3.200 €'],src:['comparison: Berlin BVG, Hamburg','Vergleichswert BVG/Hamburg'],
   tags:[['on site','vor Ort'],['shift work','Schichtdienst']],low:1},
- {t:['Tennis and sport','Rund um Tennis und Sport'],
+ {img:'tennis',t:['Tennis and sport','Rund um Tennis und Sport'],
   d:['Court keeper at a club, helping out at a club, sales in a sports shop. Fun, but better as extra income.','Platzwart, Mithilfe im Verein, Verkauf im Sportfachhandel. Macht Spaß, eher als Zusatzverdienst.'],
   lo:600,hi:1600,pay:['usually little, seasonal','meist wenig, saisonal'],src:['estimate','Schätzung'],
   tags:[['outdoors','draußen'],['moderately physical','körperlich mittel']],low:1}
 ];
-document.getElementById('rank').innerHTML=R.map((r,i)=>`<div class="row ${r.top?'top':''} ${r.low?'low':''}"><div class="num">${i+1}</div><div><h3>${b(r.t)}</h3><p>${b(r.d)}</p><div class="meta">${r.tags.map(x=>`<span class="pill">${b(x)}</span>`).join('')}</div></div><div class="pay"><b>${b(r.pay)}</b><div class="bar" aria-hidden="true"><i style="left:${r.lo/MAX*100}%;width:${(r.hi-r.lo)/MAX*100}%"></i></div><small>${b(r.src)}</small></div></div>`).join('');
+document.getElementById('rank').innerHTML=R.map((r,i)=>`<div class="row ${r.top?'top':''} ${r.low?'low':''}"><div class="num">${i+1}</div><img src="img/${r.img}.webp" alt="" loading="lazy" width="720" height="480"><div><h3>${b(r.t)}</h3><p>${b(r.d)}</p><div class="meta">${r.tags.map(x=>`<span class="pill">${b(x)}</span>`).join('')}</div></div><div class="pay"><b>${b(r.pay)}</b><div class="bar" aria-hidden="true"><i style="left:${r.lo/MAX*100}%;width:${(r.hi-r.lo)/MAX*100}%"></i></div><small>${b(r.src)}</small></div></div>`).join('');
 
 const E=[
  {n:'uvex group',w:['Fürth','Fürth'],u:'https://uvex-group.com/en/career/uvex-group-as-an-employer/',d:['Workwear and sports apparel. Recently looked for someone to manage workwear product data, with textile experience.','Arbeits- und Sportbekleidung. Suchte zuletzt jemanden für Stammdaten Workwear mit Textilerfahrung.']},
@@ -248,7 +222,9 @@ const E=[
  {n:'adidas / Puma',w:['Herzogenaurach, about 25 km','Herzogenaurach, ca. 25 km'],u:'https://careers.adidas-group.com/locations/headquarters/herzogenaurach?locale=de',d:['The nearest big apparel headquarters: sourcing, QA, product development. Lots of competition, but right on the doorstep.','Die nächsten großen Bekleidungszentralen: Sourcing, QS, Produktentwicklung. Viel Konkurrenz, aber direkt vor der Haustür.']},
  {n:'Schiesser',w:['Radolfzell','Radolfzell'],u:'https://fashionunited.de/jobs-in-der-mode/head-of-sourcing-and-procurement-all-genders-radolfzell-schiesser-gmbh-karriere-radolfzell-am-bodensee-2044285',d:['Head of Sourcing & Procurement with home office and travel; requires international apparel sourcing experience.','Head of Sourcing & Procurement mit Homeoffice und Reisen; verlangt internationales Sourcing in Bekleidung.']},
  {n:'Peter Hahn, Schöffel, s.Oliver',w:['Baden-Württemberg / Bavaria','Baden-Württemberg / Bayern'],u:'https://www.stepstone.de/jobs/einkauf-textil',d:['Sourcing and QA roles, some with home office.','Sourcing- und QS-Stellen, teils mit Homeoffice.']},
- {n:'DQS, TÜV, Control Union',w:['across Germany','deutschlandweit'],u:'https://www.dqsglobal.com/de/karriere/stellenanzeigen/auditor-m-f-d-for-sedex-smeta-audits',d:['Supplier and social audits, also as a freelance auditor. Certificate required.','Lieferanten- und Sozialaudits, auch als freier Auditor. Zertifikat nötig.']}
+ {n:'DQS, TÜV, Control Union',w:['across Germany','deutschlandweit'],u:'https://www.dqsglobal.com/de/karriere/stellenanzeigen/auditor-m-f-d-for-sedex-smeta-audits',d:['Supplier and social audits, also as a freelance auditor. Certificate required.','Lieferanten- und Sozialaudits, auch als freier Auditor. Zertifikat nötig.']},
+ {n:'NORMA (Georg Roth)',w:['Fürth','Fürth'],u:'https://karriere.norma-online.de/',d:['The discounter buys its own textiles and runs textile QA at its Fürth head office (size charts, sample checks, contact with suppliers abroad); has advertised QA textile roles.','Der Discounter kauft eigene Textilien ein und hat in der Zentrale in Fürth eine Textil-QS (Maßtabellen, Musterkontrollen, Kontakt zu Lieferanten im Ausland); dort waren bereits QS-Textil-Stellen ausgeschrieben.'],c:{f:'https://karriere.norma-online.de/',fl:['Career portal (no public e-mail)','Karriereportal (keine öffentliche E-Mail)']}},
+ {n:'NKD Group',w:['Bindlach near Bayreuth, about 80 km','Bindlach bei Bayreuth, ca. 80 km'],u:'https://www.stepstone.de/cmp/de/nkd-group-gmbh-366950/jobs',d:['Textile discounter with about 500 head-office staff; buying roles (e.g. menswear) work closely with suppliers and quality management.','Textildiscounter mit rund 500 Mitarbeitern in der Zentrale; Einkaufsstellen (z. B. Menswear) arbeiten eng mit Lieferanten und Qualitätsmanagement.'],c:{f:'https://www.stepstone.de/cmp/de/nkd-group-gmbh-366950/jobs',v:1}}
 ];
 E[0].c={m:'recruiting@uvex.de',f:'https://www.uvex-group.com/de/karriere'};
 E[1].c={f:'https://www.stepstone.de/results/einkauf-textil/in-n%c3%bcrnberg',v:1};
@@ -265,6 +241,8 @@ document.getElementById('emp').innerHTML=E.map(e=>`<div class="card"><div class=
 
 const FU='https://fashionunited.de/jobs-in-der-mode/in/nurnberg';
 const L=[
+ [['NEW · KUPA / DISTRA – Textile QA employee, Schwabach (full time, 1 day/week mobile; posted 5 Dec 2026)','NEU · KUPA / DISTRA – Mitarbeiter Qualitätssicherung Textil, Schwabach (Vollzeit, 1 Tag/Woche mobil; vom 05.12.2026)'],'https://freehire.me/jobs/mitarbeiter-qualitatssicherung-textil-m-w-d-kupa-gmbh-co-kg-aojmgku3',1],
+ [['WÖHRL – assortment manager in buying, Nuremberg head office (check that it is still online)','WÖHRL – Sortimentsmanager im Einkauf, Zentrale Nürnberg (prüfen, ob noch online)'],'https://fashionunited.de/jobs-in-der-mode/sortimentsmanager-m-w-d-im-einkauf-nurnberg-1661416',1],
  [['WÖHRL – fashion adviser','WÖHRL – Modeberater'],FU],
  [['Schiesser – sales assistant, full time','Schiesser – Verkäufer, Vollzeit'],FU],
  [['Tommy Hilfiger – sales adviser, part or full time','Tommy Hilfiger – Verkaufsberater, Teil- oder Vollzeit'],FU],
@@ -274,8 +252,8 @@ const L=[
  [['Deutsche Bahn – career changers as regional train customer service (paid training)','Deutsche Bahn – Quereinstieg Kundenbetreuer im Nahverkehr (bezahlte Ausbildung)'],'https://arbeitsagentur.de/jobsuche/jobdetail/12456-1624706-1-S'],
  [['VAG Nuremberg – drivers, paid under the TV-N Bayern agreement','VAG Nürnberg – Fahrdienst, Bezahlung nach TV-N Bayern'],'https://www.stepstone.de/cmp/de/vag-verkehrs-aktiengesellschaft-71929/jobs']
 ];
-const LC=[{f:'https://karriere.woehrl.de/'},{f:FU,v:1},{f:FU,v:1},{f:FU,v:1},{f:FU,v:1},{f:L[5][1],v:1},{f:'https://db.jobs/de-de/hilfe-und-kontakt',ph:'030 297-24707',fl:['Apply online per job; applicant hotline','Online pro Stelle bewerben; Bewerber-Hotline']},{f:'https://karriere.vag.de/initiativbewerbung',fl:['Online form or unsolicited application (no public e-mail)','Online-Formular oder Initiativbewerbung (keine öffentliche E-Mail)']}];
-document.getElementById('list').innerHTML=L.map(([t,u],i)=>`<li><a href="${esc(u)}">${b(t)}</a>${C(LC[i])}</li>`).join('');
+const LC=[{m:'bewerbung@kupa-gruppe.de',ph:'09122 876794 (Anke Skowasch, HR)'},{f:'https://karriere.woehrl.de/',fl:['WÖHRL career portal (no public e-mail)','WÖHRL-Karriereportal (keine öffentliche E-Mail)']},{f:'https://karriere.woehrl.de/'},{f:FU,v:1},{f:FU,v:1},{f:FU,v:1},{f:FU,v:1},{f:'https://www.arbeitsagentur.de/jobsuche/jobdetail/10000-1206499423-S',v:1},{f:'https://db.jobs/de-de/hilfe-und-kontakt',ph:'030 297-24707',fl:['Apply online per job; applicant hotline','Online pro Stelle bewerben; Bewerber-Hotline']},{f:'https://karriere.vag.de/initiativbewerbung',fl:['Online form or unsolicited application (no public e-mail)','Online-Formular oder Initiativbewerbung (keine öffentliche E-Mail)']}];
+document.getElementById('list').innerHTML=L.map(([t,u,hot],i)=>`<li class="${hot?'hot':''}"><a href="${esc(u)}">${b(t)}</a>${C(LC[i])}</li>`).join('');
 
 const P=[
  ['Jobbörse (Arbeitsagentur)','https://www.arbeitsagentur.de/jobsuche/',['everything, incl. temp agencies','alles, auch Zeitarbeit'],['keywords Sourcing Textil, Einkauf Bekleidung, Qualitätssicherung Textil; 50 km radius','Stichworte Sourcing Textil, Einkauf Bekleidung, Qualitätssicherung Textil; 50 km Umkreis']],
@@ -293,7 +271,7 @@ document.getElementById('ptable').innerHTML=P.map(([n,u,f,t])=>`<tr>${td(0,`<a h
 
 const S=[
  ['Write down the exact former role, countries and product groups (knitwear, wovens, denim, workwear), plus English and Turkish skills.','Genaue frühere Rolle, Länder und Produktgruppen (Strick, Webware, Denim, Workwear) und die Sprachen Englisch und Türkisch aufschreiben.'],
- ['CV with numbers: buying volume, number of suppliers, savings, shorter lead times. No date of birth, no photo.','Lebenslauf mit Zahlen: Einkaufsvolumen, Zahl der Lieferanten, Einsparungen, kürzere Lieferzeiten. Ohne Geburtsdatum und ohne Foto.'],
+ ['CV with numbers: buying volume, number of suppliers, savings, shorter lead times. Open with a 3-line profile that makes the drive clear: highly motivated, reliable, eager to start right away and to keep learning. No date of birth, no photo.','Lebenslauf mit Zahlen: Einkaufsvolumen, Zahl der Lieferanten, Einsparungen, kürzere Lieferzeiten. Oben ein Kurzprofil in drei Zeilen, das den Antrieb zeigt: hoch motiviert, zuverlässig, sofort einsatzbereit und lernbereit. Ohne Geburtsdatum und ohne Foto.'],
  ['Update LinkedIn (“Open to work”) and create a Malt or freelancermap profile as a Turkey/China sourcing consultant.','LinkedIn aktualisieren („Open to work“) und ein Profil auf Malt oder freelancermap als Sourcing-Berater Türkei/China anlegen.'],
  ['Set up job alerts at the Arbeitsagentur, StepStone and FashionUnited: sourcing, textile buying, apparel QA.','Suchaufträge bei Arbeitsagentur, StepStone und FashionUnited anlegen: Sourcing, Einkauf Textil, Qualitätssicherung Bekleidung.'],
  ['Send unsolicited applications to uvex, PVH, adidas, Puma and s.Oliver; ask former suppliers and agents about assignments.','Initiativbewerbungen an uvex, PVH, adidas, Puma und s.Oliver; frühere Lieferanten und Agenten nach Aufträgen fragen.'],
@@ -323,6 +301,8 @@ Besonders einbringen kann ich:
 - Erfahrung mit «Produktgruppen, z. B. Strick, Webware, Denim»
 - «ein messbares Ergebnis, z. B. Einkaufskosten um X % gesenkt»
 
+Was mich auszeichnet, ist mein großer Einsatz: Ich arbeite mit viel Energie und Freude, bin zuverlässig, lerne gern Neues und möchte meine Erfahrung jetzt mit voller Motivation in Ihrem Team einbringen.
+
 Gern stelle ich mich persönlich vor. Mein Lebenslauf liegt bei; ich bin ab sofort verfügbar.
 
 Mit freundlichen Grüßen
@@ -340,6 +320,8 @@ What I bring:
 - hands-on experience with «product groups, e.g. knitwear, wovens, denim»
 - «a measurable result, e.g. reduced purchasing costs by X%»
 
+Above all, I bring real drive: I work with energy and commitment, I am reliable, I enjoy learning new things, and I am highly motivated to put my experience to work for your team.
+
 I would welcome the chance to discuss how I can support your team. My CV is attached, and I am available immediately.
 
 Kind regards,
@@ -356,6 +338,8 @@ Ich unterstütze Sie gern in Festanstellung, in Teilzeit oder projektweise, zum 
 - der Suche und Prüfung neuer Lieferanten
 - Qualitätssicherung und Lieferantenaudits
 - Vorbereitung auf die Anforderungen des Lieferkettengesetzes
+
+Ich bin hoch motiviert, packe gern an und kann kurzfristig starten.
 
 Hätten Sie Zeit für ein kurzes Telefonat in den nächsten Wochen?
 
