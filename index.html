@@ -4,12 +4,12 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Job ideas Nuremberg</title>
-<meta name="claude:search" content="A bilingual English and German guide with job ideas for an experienced apparel professional in the Nuremberg area: ranked career directions with salary bars, regional employers, current openings, job portals, funding and a checklist. Styled like a fashion hang tag in indigo and coral. Also: career plan, job search guide, 50 plus career orientation.">
+<meta name="claude:search" content="A bilingual English and German guide with job ideas for an experienced apparel professional in the Nuremberg area: ranked career directions with salary bars, regional employers, current openings, job portals, funding and a checklist. Styled like a fashion hang tag in teal and coral. Also: career plan, job search guide, 50 plus career orientation.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;600;800&display=swap" rel="stylesheet">
 <style>
-:root{color-scheme:light dark;--bg:light-dark(#ffffff,#0f1430);--ink:light-dark(#141a33,#eef0f8);--muted:light-dark(#4b5270,#b4b9d2);--indigo:#23306b;--ind2:light-dark(#e9ecf7,#1a2250);--coral:#e8543a;--sand:light-dark(#f3ede3,#1d2346);--line:light-dark(#d9dceb,#2e3766);--barc:light-dark(#23306b,#8fa0ff)}
+:root{color-scheme:light dark;--bg:light-dark(#fbfaf7,#0f1d21);--ink:light-dark(#1d2b2f,#eef3f2);--muted:light-dark(#56676b,#a9bcbf);--indigo:#15505e;--ind2:light-dark(#e3eff0,#16323a);--coral:#ef6f53;--sand:light-dark(#f4efe7,#142a30);--line:light-dark(#dde5e4,#28444b);--barc:light-dark(#15505e,#7fc4cf)}
 :root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
 :root[data-l=en] [data-t=de],:root[data-l=de] [data-t=en]{display:none}
 *{box-sizing:border-box;min-width:0}
@@ -24,11 +24,12 @@ h3{font-size:19px;line-height:1.25}
 p{margin:0 0 1em;max-width:68ch}
 a{color:inherit;text-decoration-color:var(--coral);text-decoration-thickness:2px;text-underline-offset:3px}
 a:focus-visible,button:focus-visible{outline:3px solid var(--coral);outline-offset:2px}
-.hero{background:var(--indigo);color:#fff}
+.hero{background:var(--sand);color:var(--ink)}
 .hero .in{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);gap:clamp(24px,4vw,56px);align-items:center}
-.hero p{color:#dfe3f5;font-size:18px}
-.hero .lead{font-size:20px;color:#fff}
-.tag{width:100%;height:auto;display:block;border-radius:14px;box-shadow:0 18px 40px rgba(0,0,0,.35)}
+.hero p{color:var(--muted);font-size:18px}
+.hero .lead{font-size:20px;color:var(--ink)}
+.hero h1{color:var(--indigo)}:root[data-theme=dark] .hero h1{color:#9fd3dc}@media(prefers-color-scheme:dark){:root:not([data-theme=light]) .hero h1{color:#9fd3dc}}
+.tag{width:100%;height:auto;display:block;border-radius:14px;box-shadow:0 14px 34px rgba(21,80,94,.22)}
 nav{position:sticky;top:0;z-index:5;background:var(--bg);border-bottom:1px solid var(--line)}
 nav .wrap{display:flex;align-items:center;gap:8px;max-width:1180px;margin:0 auto;padding:8px max(5vw,16px)}
 nav .scroll{display:flex;gap:4px;flex:1}
@@ -59,7 +60,8 @@ table{width:100%;border-collapse:collapse;margin-top:20px}
 th,td{text-align:left;padding:12px 10px;border-bottom:1px solid var(--line);vertical-align:top;font-size:15.5px}
 th{font-size:14px;color:var(--muted);font-weight:600}
 td:first-child{font-weight:600}
-.money{background:var(--coral);color:#fff}
+.money{background:var(--indigo);color:#fff}
+.money .big{color:#ffd2c6}
 .money .in{display:grid;grid-template-columns:minmax(0,auto) minmax(0,1fr);gap:20px 48px;align-items:center}
 .money .big{font-size:clamp(56px,9vw,104px);font-weight:800;line-height:1}
 .money a{text-decoration-color:#fff}
@@ -69,6 +71,20 @@ ul.check input{width:22px;height:22px;flex:none;margin:2px 0 0;accent-color:var(
 ul.check input:checked+span{color:var(--muted);text-decoration:line-through}
 .listings{columns:2 300px;gap:32px;padding-left:1.1em;margin:12px 0 0}
 .listings li{margin-bottom:8px;break-inside:avoid}
+.jm{color:var(--muted);font-size:14.5px;font-weight:400}
+.jn{font-size:14.5px;font-weight:400;margin-top:2px}
+.listings.top{columns:auto;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,340px),1fr));gap:14px;padding:0}
+.listings.top li{margin:0}
+details.portal{background:var(--bg);border:1px solid var(--line);border-radius:12px;margin-top:12px}
+details.portal summary{display:flex;flex-wrap:wrap;gap:4px 14px;align-items:baseline;padding:14px 16px;cursor:pointer;min-height:44px;list-style:none}
+details.portal summary::-webkit-details-marker{display:none}
+details.portal summary::before{content:"+";font-weight:800;color:var(--coral);width:14px}
+details.portal[open] summary::before{content:"–"}
+.pn{font-weight:800;font-size:18px}.pf{color:var(--muted);font-size:14.5px}.pc{margin-left:auto;font-size:13.5px;font-weight:600;background:var(--ind2);padding:2px 10px;border-radius:99px}
+.pb{padding:0 16px 16px 44px}.pb p{font-size:15px;color:var(--muted)}
+ol.jobs{margin:8px 0 0;padding-left:1.3em;display:grid;gap:6px}
+ol.jobs a{font-weight:600}
+@media(max-width:600px){.pb{padding-left:16px}}
 .listings li.hot{list-style:none;margin-left:-1.1em;background:var(--ind2);border-left:4px solid var(--coral);padding:12px 14px;border-radius:8px;font-weight:600}
 footer{background:var(--indigo);color:#dfe3f5;font-size:14px}
 footer a{color:#fff}
@@ -104,8 +120,8 @@ footer p{max-width:none}
   <div class="scroll">
     <a href="#ranking"><span data-t="en">Ranking</span><span data-t="de">Rangliste</span></a>
     <a href="#employers"><span data-t="en">Employers</span><span data-t="de">Arbeitgeber</span></a>
-    <a href="#openings"><span data-t="en">Openings</span><span data-t="de">Stellen</span></a>
-    <a href="#portals"><span data-t="en">Where to look</span><span data-t="de">Wo suchen</span></a>
+    <a href="#openings"><span data-t="en">Best matches</span><span data-t="de">Top-Stellen</span></a>
+    <a href="#portals"><span data-t="en">All openings</span><span data-t="de">Alle Stellen</span></a>
     <a href="#funding"><span data-t="en">Funding</span><span data-t="de">Förderung</span></a>
     <a href="#steps"><span data-t="en">Next steps</span><span data-t="de">Nächste Schritte</span></a>
     <a href="#templates"><span data-t="en">Message templates</span><span data-t="de">Vorlagen</span></a>
@@ -132,20 +148,17 @@ footer p{max-width:none}
 
 <section class="band" id="openings">
   <div class="in">
-    <h2><span data-t="en">Current openings in and around Nuremberg</span><span data-t="de">Ausgeschriebene Stellen in und um Nürnberg</span></h2>
-    <p><span data-t="en">As of mid-December 2026, from <a href="https://fashionunited.de/jobs-in-der-mode/in/nurnberg">FashionUnited</a> and the employment agency's job board. Check that a listing is still online before applying.</span><span data-t="de">Stand Mitte Dezember 2026, laut <a href="https://fashionunited.de/jobs-in-der-mode/in/nurnberg">FashionUnited</a> und der Jobbörse der Arbeitsagentur. Vor der Bewerbung prüfen, ob die Anzeige noch online ist.</span></p>
-    <ul class="listings" id="list"></ul>
+    <h2><span data-t="en">Best matches right now</span><span data-t="de">Die besten Treffer gerade</span></h2>
+    <p><span data-t="en">Picked from all portals below, as of 14 Dec 2026: the openings that fit sourcing, buying and textile QA experience best. Check that a listing is still online before applying.</span><span data-t="de">Aus allen Portalen unten ausgewählt, Stand 14.12.2026: die Stellen, die am besten zu Erfahrung in Sourcing, Einkauf und Textil-QS passen. Vor der Bewerbung prüfen, ob die Anzeige noch online ist.</span></p>
+    <ul class="listings top" id="list"></ul>
   </div>
 </section>
 
 <section class="band sand" id="portals">
   <div class="in">
-    <h2><span data-t="en">Where to look: specialist portals, not just aggregators</span><span data-t="de">Wo suchen: Fachportale statt nur Aggregatoren</span></h2>
-    <p><span data-t="en">Many expert jobs in fashion appear only on industry portals, on LinkedIn or on company career pages.</span><span data-t="de">Viele Expertenstellen in der Mode erscheinen nur auf Branchenportalen, auf LinkedIn oder auf den Karriereseiten der Firmen.</span></p>
-    <div class="scroll"><table class="stack">
-      <thead><tr><th><span data-t="en">Portal</span><span data-t="de">Portal</span></th><th><span data-t="en">Best for</span><span data-t="de">Wofür</span></th><th><span data-t="en">Tip</span><span data-t="de">Tipp</span></th></tr></thead>
-      <tbody id="ptable"></tbody>
-    </table></div>
+    <h2><span data-t="en">All openings, portal by portal</span><span data-t="de">Alle Stellen, nach Portal sortiert</span></h2>
+    <p><span data-t="en">Up to ten openings per portal, already filtered. Tap a portal to open its list.</span><span data-t="de">Bis zu zehn Stellen pro Portal, schon vorsortiert. Auf ein Portal tippen, um die Liste zu öffnen.</span></p>
+    <div id="pl"></div>
   </div>
 </section>
 
@@ -239,35 +252,90 @@ const C=c=>{if(!c)return '';let h='';
  return `<div class="contact">${h}</div>`};
 document.getElementById('emp').innerHTML=E.map(e=>`<div class="card"><div class="where">${b(e.w)}</div><h3><a href="${esc(e.u)}">${esc(e.n)}</a></h3><p>${b(e.d)}</p>${C(e.c)}</div>`).join('');
 
-const FU='https://fashionunited.de/jobs-in-der-mode/in/nurnberg';
-const L=[
- [['NEW · KUPA / DISTRA – Textile QA employee, Schwabach (full time, 1 day/week mobile; posted 5 Dec 2026)','NEU · KUPA / DISTRA – Mitarbeiter Qualitätssicherung Textil, Schwabach (Vollzeit, 1 Tag/Woche mobil; vom 05.12.2026)'],'https://freehire.me/jobs/mitarbeiter-qualitatssicherung-textil-m-w-d-kupa-gmbh-co-kg-aojmgku3',1],
- [['WÖHRL – assortment manager in buying, Nuremberg head office (check that it is still online)','WÖHRL – Sortimentsmanager im Einkauf, Zentrale Nürnberg (prüfen, ob noch online)'],'https://fashionunited.de/jobs-in-der-mode/sortimentsmanager-m-w-d-im-einkauf-nurnberg-1661416',1],
- [['WÖHRL – fashion adviser','WÖHRL – Modeberater'],FU],
- [['Schiesser – sales assistant, full time','Schiesser – Verkäufer, Vollzeit'],FU],
- [['Tommy Hilfiger – sales adviser, part or full time','Tommy Hilfiger – Verkaufsberater, Teil- oder Vollzeit'],FU],
- [['More & More – fashion adviser; Street One – new store in Nuremberg','More & More – Modeberater; Street One – Neueröffnung Nürnberg'],FU],
- [['PANDORA – store manager, Franken Center','PANDORA – Store Manager, Franken Center'],FU],
- [['adidas – retail assistant, Herzogenaurach (28–35 h, 12-month contract)','adidas – Retail Assistant, Herzogenaurach (28–35 Std., befristet 12 Monate)'],'https://www.arbeitsagentur.de/jobsuche/jobdetail/10000-1206499423-S'],
- [['Deutsche Bahn – career changers as regional train customer service (paid training)','Deutsche Bahn – Quereinstieg Kundenbetreuer im Nahverkehr (bezahlte Ausbildung)'],'https://arbeitsagentur.de/jobsuche/jobdetail/12456-1624706-1-S'],
- [['VAG Nuremberg – drivers, paid under the TV-N Bayern agreement','VAG Nürnberg – Fahrdienst, Bezahlung nach TV-N Bayern'],'https://www.stepstone.de/cmp/de/vag-verkehrs-aktiengesellschaft-71929/jobs']
+const SS='https://www.stepstone.de/stellenangebote--';
+const LI='https://de.linkedin.com/jobs/view/';
+const BA='https://www.arbeitsagentur.de/jobsuche/jobdetail/';
+const FUJ='https://fashionunited.de/jobs-in-der-mode/';
+const TW='https://tw.jobs/jobs/';
+const TOP=[
+ {t:'Mitarbeiter Qualitätssicherung Textil',e:'KUPA / DISTRA',w:'Schwabach, ~15 km',u:'https://freehire.me/jobs/mitarbeiter-qualitatssicherung-textil-m-w-d-kupa-gmbh-co-kg-aojmgku3',n:['Full time, 1 day/week mobile; posted 5 Dec 2026. Contact with international suppliers and test labs.','Vollzeit, 1 Tag/Woche mobil; vom 05.12.2026. Kontakt zu internationalen Lieferanten und Prüfinstituten.'],c:{m:'bewerbung@kupa-gruppe.de',ph:'09122 876794 (Anke Skowasch, HR)'}},
+ {t:'Einkäufer (m/w/d) Textil',e:'Witt-Gruppe',w:'Weiden i. d. OPf., ~100 km',u:LI+'eink%C3%A4ufer-m-w-d-textil-at-witt-gruppe-4492499579',n:['Textile buyer at a large mail-order fashion group; posted about 3 weeks ago.','Textileinkauf bei einer großen Versandhandelsgruppe für Mode; vor ca. 3 Wochen veröffentlicht.']},
+ {t:'(Junior) Product Manager',e:'Création Gross',w:'Hersbruck, ~30 km',u:SS+'Junior-Product-Manager-91217-Hersbruck-Creation-Gross-GmbH-Co-KG--14619367-inline.html',n:['Product management for knit, jersey and shirts; titled “junior”, but very close to home.','Produktmanagement für Strick, Jersey und Hemden; als „Junior“ ausgeschrieben, aber sehr nah.']},
+ {t:'Senior Einkäufer (m/w/d) mit Leitungsperspektive',e:'h & m gutberlet (Kaweco)',w:'Nürnberg',u:SS+'Senior-Einkaeufer-m-w-d-mit-Leitungsperspektive-Nuernberg-h-m-gutberlet-gmbh--14839325-inline.html',n:['Senior buyer in Nuremberg (writing instruments, not textiles), with a path to head of buying.','Senior-Einkauf in Nürnberg (Schreibgeräte, nicht Textil), mit Perspektive Einkaufsleitung.']},
+ {t:'Sortimentsmanager (m/w/d) im Einkauf',e:'WÖHRL',w:'Nürnberg',u:FUJ+'sortimentsmanager-m-w-d-im-einkauf-nurnberg-1661416',n:['Buying at the Nuremberg fashion retailer; check that it is still online.','Einkauf beim Nürnberger Modehaus; prüfen, ob noch online.'],c:{f:'https://karriere.woehrl.de/',fl:['WÖHRL career portal (no public e-mail)','WÖHRL-Karriereportal (keine öffentliche E-Mail)']}},
+ {t:'Senior Materials Sourcing Manager (m/w/d)',e:'Schöffel',w:'Schwabmünchen',u:LI+'senior-materials-sourcing-manager-m-w-d-at-sch%C3%B6ffel-sport-4482498768',n:['Outdoor apparel; material sourcing with international suppliers.','Outdoor-Bekleidung; Materialbeschaffung bei internationalen Lieferanten.']},
+ {t:'Head of Sourcing & Procurement',e:'Schiesser',w:'Radolfzell',u:FUJ+'head-of-sourcing-and-procurement-all-genders-radolfzell-schiesser-gmbh-karriere-radolfzell-am-bodensee-2044285',n:['Home office plus travel; posted 5 Nov 2026.','Homeoffice plus Reisen; vom 05.11.2026.']},
+ {t:'Reisetechniker (m/w/x)',e:'Goldeck Textil',w:'Seeboden (Austria)',u:FUJ+'reisetechniker-m-w-x-seeboden-2049540',n:['Quality standards at partner factories in Asia and Europe; €40,000–65,000 a year.','Qualitätsstandards in Partnerwerken in Asien und Europa; 40.000–65.000 € im Jahr.']},
+ {t:'Head of Sales Fachhandel & POS (m/w/d)',e:'Mühldorfer',w:['location of your choice in Germany','Standort frei wählbar in Deutschland'],u:TW+'head-of-sales-fachhandel-pos-m-w-d-174559-muehldorfer-gmbh-co-kg/',n:['Home textiles; work from anywhere in Germany.','Heimtextilien; Arbeitsort frei wählbar.']}
 ];
-const LC=[{m:'bewerbung@kupa-gruppe.de',ph:'09122 876794 (Anke Skowasch, HR)'},{f:'https://karriere.woehrl.de/',fl:['WÖHRL career portal (no public e-mail)','WÖHRL-Karriereportal (keine öffentliche E-Mail)']},{f:'https://karriere.woehrl.de/'},{f:FU,v:1},{f:FU,v:1},{f:FU,v:1},{f:FU,v:1},{f:'https://www.arbeitsagentur.de/jobsuche/jobdetail/10000-1206499423-S',v:1},{f:'https://db.jobs/de-de/hilfe-und-kontakt',ph:'030 297-24707',fl:['Apply online per job; applicant hotline','Online pro Stelle bewerben; Bewerber-Hotline']},{f:'https://karriere.vag.de/initiativbewerbung',fl:['Online form or unsolicited application (no public e-mail)','Online-Formular oder Initiativbewerbung (keine öffentliche E-Mail)']}];
-document.getElementById('list').innerHTML=L.map(([t,u,hot],i)=>`<li class="${hot?'hot':''}"><a href="${esc(u)}">${b(t)}</a>${C(LC[i])}</li>`).join('');
-
-const P=[
- ['Jobbörse (Arbeitsagentur)','https://www.arbeitsagentur.de/jobsuche/',['everything, incl. temp agencies','alles, auch Zeitarbeit'],['keywords Sourcing Textil, Einkauf Bekleidung, Qualitätssicherung Textil; 50 km radius','Stichworte Sourcing Textil, Einkauf Bekleidung, Qualitätssicherung Textil; 50 km Umkreis']],
- ['StepStone','https://www.stepstone.de/jobs/einkauf-textil',['specialist and management roles','Fach- und Führungsstellen'],['“Homeoffice” filter; include remote jobs from all of Germany','Filter „Homeoffice“; Remote-Stellen aus ganz Deutschland mitnehmen']],
- ['FashionUnited','https://fashionunited.de/jobs-in-der-mode/in/nurnberg',['fashion only','nur Mode'],['the freshest local listings, from sales to buying','die frischesten Stellen der Region, vom Verkauf bis zum Einkauf']],
- ['TextilWirtschaft','https://www.textilwirtschaft.de/',['industry portal','Branchenportal'],['read the news too: projects and contacts turn up there','auch die News lesen: Hier tauchen Projekte und Ansprechpartner auf']],
- ['LinkedIn','https://www.linkedin.com/',['recruiters, interim','Recruiter, Interim'],['profile in German and English, “Open to work”, connect with former suppliers','Profil auf Deutsch und Englisch, „Open to work“, frühere Lieferanten vernetzen']],
- ['Malt / freelancermap','https://www.malt.de/',['freelance assignments','freie Aufträge'],['profile “textile sourcing Turkey/China, QA, supplier audits”','Profil „Textil-Sourcing Türkei/China, QS, Lieferantenaudits“']],
- ['Senior Expert Service','https://www.ses-bonn.de/',['assignments abroad as an expert','Auslandseinsätze als Experte'],['volunteer (travel and lodging covered), free sign-up; fresh references','ehrenamtlich (Reise und Unterkunft bezahlt), Anmeldung kostenlos; frische Referenzen']],
- ['Stadt Nürnberg','https://www.nuernberg.de/internet/arbeitgeberin/direkteinstieg_stellenmarkt.html',['public sector','öffentlicher Dienst'],['ask tennis clubs directly, they rarely advertise','Tennisvereine dagegen direkt fragen, sie inserieren selten']]
+const PORT=[
+ {n:'Jobbörse (Arbeitsagentur)',u:'https://www.arbeitsagentur.de/jobsuche/',f:['everything, incl. temp agencies','alles, auch Zeitarbeit'],tip:['Search within 50 km of Nuremberg. Few textile expert jobs locally; general buying roles fit his skills too.','Suche im Umkreis von 50 km um Nürnberg. Lokal kaum Textil-Expertenstellen; allgemeine Einkaufsstellen passen aber auch.'],j:[
+  ['Teamleiter Vertrieb Außendienst (m/w/d)','FHB original (Berufsbekleidung)','≤50 km',BA+'10001-1004103404-S'],
+  ['Senior strategischer Einkäufer (m/w/d)','Hays (Standort Nürnberg)','Nürnberg',BA+'13319-898900%252F1_5289CS-S'],
+  ['Strategische Einkäuferin (m/w/d)','DIS AG Nürnberg','Nürnberg',BA+'12633-d2ae6b05_JB5270485-S'],
+  ['Strategischer Einkäufer (m/w/d)','I.K. Hofmann','≤50 km',BA+'11868-13946007-S'],
+  ['Einkäufer (m/w/d)','IMO Holding','≤50 km',BA+'10001-1003879294-S'],
+  ['Modeberater/in für Herrenanzüge','Murk Bekleidungshaus','≤50 km',BA+'10001-1002299329-S'],
+  ['Modeberater (m/w/d) in Vollzeit','Rudolf Wöhrl SE','≤50 km',BA+'10001-1004126080-S'],
+  ['Modeberater/in Herrenausstatter Linus, Teilzeit','Ingo Holzer','Nürnberg',BA+'10001-1003102393-S'],
+  ['Modeverkäufer / Modeberater (m/w/d)','Engbers','≤50 km',BA+'10001-1003918575-S'],
+  ['Store Opening Street One und CECIL','CBR','Nürnberg',BA+'10001-1004100491-S']]},
+ {n:'StepStone',u:'https://www.stepstone.de/jobs/einkauf-textil/in-n%C3%BCrnberg?radius=50',f:['specialist and management roles','Fach- und Führungsstellen'],tip:['Use the “Homeoffice” filter and also look at remote jobs across Germany.','Filter „Homeoffice“ nutzen und auch Remote-Stellen in ganz Deutschland ansehen.'],j:[
+  ['(Junior) Product Manager','Création Gross','Hersbruck',SS+'Junior-Product-Manager-91217-Hersbruck-Creation-Gross-GmbH-Co-KG--14619367-inline.html'],
+  ['Senior Einkäufer (m/w/d) mit Leitungsperspektive','h & m gutberlet','Nürnberg',SS+'Senior-Einkaeufer-m-w-d-mit-Leitungsperspektive-Nuernberg-h-m-gutberlet-gmbh--14839325-inline.html'],
+  ['Bekleidungstechniker/in (m/w/d)','Authentic Style','Marktbreit',SS+'Bekleidungstechniker-in-m-w-d-Marktbreit-Authentic-Style-Vertriebs-GmbH-Co-KG--14660862-inline.html'],
+  ['Projektassistenz / Vertriebsassistenz – Textil & B2B','Peacock Textiles','Nürnberg',SS+'Mitarbeiter-Projektassistenz-Vertriebsassistenz-m-w-d-Textil-B2B-Nuernberg-Peacock-Textiles-GmbH--14483400-inline.html'],
+  ['Sachbearbeiter Beschaffung (m/w/d)','ARNDT (igefa)','Nürnberg',SS+'Sachbearbeiter-Beschaffung-m-w-d-Nuernberg-ARNDT-GmbH-Co-KG--14867175-inline.html'],
+  ['Kaufmännischer Mitarbeiter – Schwerpunkt Einkauf','check up products','Ansbach',SS+'Kaufmaennischer-Mitarbeiter-m-w-d-Schwerpunkt-Einkauf-Ansbach-check-up-products-GmbH--14864478-inline.html'],
+  ['Area Sales Manager (gn)','RIANI','Bayern',SS+'Area-Sales-Manager-gn-Bayern-RIANI-GmbH--14717969-inline.html'],
+  ['Vertriebsleiter Composites / Technische Textilien','ExpertHeads Consulting','bundesweit',SS+'Vertriebsleiter-Composites-Technische-Textilien-m-w-d-bundesweit-ExpertHeads-Consulting--14852846-inline.html'],
+  ['Junior Produktmanager Erwachsene / Einkauf','BLUE SEVEN','Oberstaufen',SS+'Junior-Produktmanager-Erwachsene-Einkauf-m-w-d-Oberstaufen-BLUE-SEVEN-c-o-Heinrich-Obermeyer-GmbH-Co-KG--14854082-inline.html'],
+  ['Mitarbeiter Qualitätslabor Textil (w/m/d)','Julius Zorn','Aichach',SS+'Mitarbeiter-Qualitaetslabor-Textil-w-m-d-86551-Aichach-Julius-Zorn-GmbH--14850093-inline.html']]},
+ {n:'FashionUnited',u:'https://fashionunited.de/jobs-in-der-mode/in/nurnberg',f:['fashion only','nur Mode'],tip:['The freshest fashion listings, from sales to buying.','Die frischesten Modestellen, vom Verkauf bis zum Einkauf.'],j:[
+  ['Head of Sourcing & Procurement','Schiesser','Radolfzell',FUJ+'head-of-sourcing-and-procurement-all-genders-radolfzell-schiesser-gmbh-karriere-radolfzell-am-bodensee-2044285'],
+  ['Reisetechniker (m/w/x)','Goldeck Textil','Seeboden (AT)',FUJ+'reisetechniker-m-w-x-seeboden-2049540'],
+  ['Junior Specialist Buying & Sourcing – Knit Women','Tom Tailor','Hamburg / Homeoffice',FUJ+'junior-specialist-buying-and-sourcing-m-w-d-knit-women-hamburg-2051555'],
+  ['(Senior) Buyer Women’s Footwear','SNIPES','Köln',FUJ+'senior-buyer-womens-footwear-all-genders-koln-2024447'],
+  ['Referent Zoll / Customs Manager','SNIPES','Köln',FUJ+'referent-zoll-customs-manager-all-genders-koln-2034576'],
+  ['Bekleidungstechniker – Technische Arbeitsvorbereitung','LUISA CERANO','Nürtingen',FUJ+'bekleidungstechniker-technische-arbeitsvorbereitung-m-w-d-nurtingen-2054334'],
+  ['Area Sales Manager – Außendienst Bayern','Godske Group','Bayern',FUJ+'area-sales-manager-aussendienst-bayern-m-w-d-bayern-2022933'],
+  ['Area Sales Manager Bayern & Österreich','Authentic Style','München',FUJ+'area-sales-manager-m-w-d-bayern-and-osterreich-munchen-2049669'],
+  ['Visual Merchandiser – Ludwigsplatz','C&A','Nürnberg',FUJ+'visual-merchandiser-m-w-d-nurnberg-ludwigsplatz-nurnberg-2046462'],
+  ['Stellv. Filialleiter / Assistant Shop Manager','JACK & JONES','Nürnberg',FUJ+'stellv-filialleiter-assistant-shop-manager-all-genders-nurnberg-karolinenstrasse-nurnberg-2054721']]},
+ {n:'TW Jobs (TextilWirtschaft)',u:'https://tw.jobs/',f:['industry portal for specialists and managers','Branchenportal für Fach- und Führungskräfte'],tip:['Read the TextilWirtschaft news too: projects and contacts turn up there.','Auch die TextilWirtschaft-News lesen: Dort tauchen Projekte und Ansprechpartner auf.'],j:[
+  ['Head of Sales Fachhandel & POS','Mühldorfer','Standort frei wählbar',TW+'head-of-sales-fachhandel-pos-m-w-d-174559-muehldorfer-gmbh-co-kg/'],
+  ['Einkäufer / Einkaufsleitung Damenmode','Mode von Feucht','Innsbruck (AT)',TW+'einkaeufer-einkaufsleitung-damenmode-m-w-d-174952-mode-von-feucht-gmbh/'],
+  ['Wareneingangsprüfung / Qualitätskontrolle','Bw Bekleidungsmanagement','Walsrode',TW+'mitarbeiter-wareneingangspruefung-qualitaetskontrolle-w-m-d-175084-bw-bekleidungsmanagement-gmbh/'],
+  ['Wareneingangsprüfung / Qualitätskontrolle','Bw Bekleidungsmanagement','Osterrönfeld',TW+'mitarbeiter-w-m-d-wareneingangspruefung-qualitaetskontrolle-174853-bw-bekleidungsmanagement-gmbh/'],
+  ['Außendienst – Verkaufsgebiet Bayern Süd','Löffler','Raum München',TW+'mitarbeiterin-aussendienst-deutschland-verkaufsgebiet-bayern-sued-mwd-174969-loeffler-gmbh/'],
+  ['Bekleidungstechniker (m/w/d)','Development Never Stops','München',TW+'bekleidungstechniker-m-w-d-174774-development-never-stops-alpha-emea-gmbh/'],
+  ['Bekleidungstechniker*in (w/m/d)','Starlight Textil-Handels','Hamburg',TW+'bekleidungstechnikerin-w-m-d-174169-starlight-textil-handels-gmbh/'],
+  ['Handelsagenturen für Lederjacken und Outerwear (selbständig)','FREYR&SON / Mauritius','Bayern / bundesweit','https://tw.jobs/jobs-der-woche/'],
+  ['Senior Buyer Fashion & Private Label','CKT Moden (AUST)','Hamburg','https://tw.jobs/jobs-der-woche/'],
+  ['Einkaufsassistenz (m/w/d)','DW-Shop','Königswinter',TW+'einkaufsassistenz-m-w-d-174970-dw-shop-gmbh/']]},
+ {n:'LinkedIn',u:'https://de.linkedin.com/jobs/textile-sourcing-stellen',f:['recruiters, interim','Recruiter, Interim'],tip:['Profile in German and English, “Open to work”, connect with former suppliers.','Profil auf Deutsch und Englisch, „Open to work“, frühere Lieferanten vernetzen.'],j:[
+  ['Einkäufer (m/w/d) Textil','Witt-Gruppe','Weiden i. d. OPf.',LI+'eink%C3%A4ufer-m-w-d-textil-at-witt-gruppe-4492499579'],
+  ['Global Sourcing Assistant (m/w/d) Knit','Witt-Gruppe','Weiden i. d. OPf.',LI+'global-sourcing-assistant-m-w-d-knit-at-witt-gruppe-4492706056'],
+  ['Senior Materials Sourcing Manager','Schöffel','Schwabmünchen',LI+'senior-materials-sourcing-manager-m-w-d-at-sch%C3%B6ffel-sport-4482498768'],
+  ['Einkauf Skibekleidung (Perspektive Leitung Textileinkauf)','Obpacher','Passau',LI+'einkauf-skibekleidung-mit-perspektive-leitung-textileinkauf-at-obpacher-4494859629'],
+  ['Team Lead Material Management Apparel','JACK WOLFSKIN','Eschborn',LI+'team-lead-material-management-apparel-m-f-d-at-jack-wolfskin-4481904694'],
+  ['Production & Buying Manager:in (Fashion)','Nom Originals','Berlin',LI+'production-buying-manager-in-fashion-at-nom-originals-4489709862'],
+  ['Einkauf Apparel / Junior Buyer','TITUS','Münster',LI+'einkauf-apparel-junior-buyer-m-w-d-at-titus-4494761777'],
+  ['Category Manager / Einkäufer Textil / Nonfood','Kaufhaus Martin Stolz','Burg auf Fehmarn',LI+'category-manager-m-w-d-eink%C3%A4ufer-m-w-d-textil-nonfood-at-kaufhaus-martin-stolz-gmbh-4492556951'],
+  ['Sachbearbeiter Einkauf (m/w/d)','CorpoTex','Lahnau / Wetzlar',LI+'sachbearbeiter-einkauf-m-w-d-in-lahnau-wetzlar-60km-n%C3%B6rdlich-frankfurt-am-main-at-corpotex-gmbh-textile-konzepte-f%C3%BCr-premium-brands-4492382885'],
+  ['Sachbearbeiter Einkauf (m/w/d)','Kreuznacher Zentralwäscherei','Bad Kreuznach',LI+'sachbearbeiter-einkauf-m-w-d-at-kreuznacher-zentralw%C3%A4scherei-gmbh-co-mietw%C3%A4sche-kg-4500275139']]},
+ {n:'Malt / freelancermap',u:'https://www.malt.de/',f:['freelance assignments','freie Aufträge'],tip:['Projects are only visible after signing up, so there is no list here. Create a profile “Textile sourcing Turkey/China, QA, supplier audits” and clients will find you.','Projekte sieht man erst nach der Anmeldung, deshalb hier keine Liste. Profil „Textil-Sourcing Türkei/China, QS, Lieferantenaudits“ anlegen, dann finden einen die Auftraggeber.'],j:[]},
+ {n:'Senior Expert Service',u:'https://www.ses-bonn.de/experts/expert-werden/offene-anfragen',f:['assignments abroad as an expert','Auslandseinsätze als Experte'],tip:['Volunteer: travel and lodging are covered, no salary. Textile is on the “urgently wanted” list. Open textile requests right now:','Ehrenamtlich: Reise und Unterkunft bezahlt, kein Gehalt. Textil steht auf der Liste „dringend gesucht“. Offene Textil-Anfragen gerade:'],c:{m:'ses@ses-bonn.de',ph:'+49 228 26090-0'},j:[
+  ['Weberei: Webstühle und Garnqualität optimieren (3–4 Wochen)','SES-Anfrage EC-TEXTILSP','Sangolquí, Ecuador','https://www.ses-bonn.de/experts/expert-werden/offene-anfragen'],
+  ['Schulung: digitales Modedesign und CAD-Schnittsoftware (3–4 Wochen)','SES-Anfrage MX-NLUADM','Monterrey, Mexiko','https://www.ses-bonn.de/experts/expert-werden/offene-anfragen'],
+  ['Lederverarbeitung: Produktqualität schulen (3–4 Wochen)','SES-Anfrage LEDER','weltweit','https://www.ses-bonn.de/experts/expert-werden/offene-anfragen']]},
+ {n:'Stadt Nürnberg',u:'https://online-service.nuernberg.de/jobs/index.php?ac=search_result',f:['public sector, paid under TVöD','öffentlicher Dienst, Bezahlung nach TVöD'],tip:['Currently 30 openings, mostly for specialists; these two need no specific degree:','Aktuell 30 Stellen, meist für Fachkräfte; diese zwei brauchen keinen speziellen Abschluss:'],j:[
+  ['Verwaltungskraft in der Finanzbuchhaltung (EGr. 7 TVöD)','NürnbergStift','Nürnberg','https://online-service.nuernberg.de/jobs/index.php?ac=jobad&id=10906'],
+  ['Kassierer/in (EGr. 4 TVöD)','Nürnberg Bad','Nürnberg','https://online-service.nuernberg.de/jobs/index.php?ac=jobad&id=10917']]}
 ];
-const H=[['Portal','Portal'],['Best for','Wofür'],['Tip','Tipp']];
-const td=(i,x)=>`<td data-en="${esc(H[i][0])}" data-de="${esc(H[i][1])}">${x}</td>`;
-document.getElementById('ptable').innerHTML=P.map(([n,u,f,t])=>`<tr>${td(0,`<a href="${esc(u)}">${esc(n)}</a>`)}${td(1,b(f))}${td(2,b(t)+(n==='Senior Expert Service'?C({m:'ses@ses-bonn.de',ph:'+49 228 26090-0'}):''))}</tr>`).join('');
+const city=w=>Array.isArray(w)?b(w):esc(w);
+document.getElementById('list').innerHTML=TOP.map(x=>`<li class="hot"><a href="${esc(x.u)}">${esc(x.t)}</a><div class="jm">${esc(x.e)} · ${city(x.w)}</div><div class="jn">${b(x.n)}</div>${C(x.c||{f:x.u,v:1})}</li>`).join('');
+document.getElementById('pl').innerHTML=PORT.map((p,i)=>`<details class="portal" ${i<2?'open':''}><summary><span class="pn">${esc(p.n)}</span><span class="pf">${b(p.f)}</span><span class="pc">${p.j.length?p.j.length+' '+b(['openings','Stellen']):b(['no public list','keine öffentliche Liste'])}</span></summary><div class="pb"><p>${b(p.tip)} <a href="${esc(p.u)}">${b(['Open portal','Portal öffnen'])} →</a></p>${p.c?C(p.c):''}${p.j.length?`<ol class="jobs">${p.j.map(([t,e,w,u])=>`<li><a href="${esc(u)}">${esc(t)}</a> <span class="jm">${esc(e)} · ${esc(w)}</span></li>`).join('')}</ol>`:''}</div></details>`).join('');
 
 const S=[
  ['Write down the exact former role, countries and product groups (knitwear, wovens, denim, workwear), plus English and Turkish skills.','Genaue frühere Rolle, Länder und Produktgruppen (Strick, Webware, Denim, Workwear) und die Sprachen Englisch und Türkisch aufschreiben.'],
